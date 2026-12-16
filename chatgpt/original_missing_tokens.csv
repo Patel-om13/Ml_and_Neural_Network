@@ -1,0 +1,10 @@
+raw_repr,pregnancies,glucose,blood_pressure,skin_thickness,insulin,bmi,diabetes_pedigree_function,age,outcome,total
+'N/A',0,9,0,0,47,0,0,0,0,56
+'? ',25,0,0,0,0,0,0,0,0,25
+' missing ',0,0,0,0,0,21,0,0,0,21
+'?',0,11,4,0,0,0,0,0,0,15
+'-999',0,0,9,0,0,0,0,0,0,9
+'n/a',0,0,9,0,0,0,0,0,0,9
+'None',0,0,8,0,0,0,0,0,0,8
+'missing',0,8,0,0,0,0,0,0,0,8
+'null',0,6,0,0,0,0,0,0,0,6
